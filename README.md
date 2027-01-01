@@ -167,7 +167,7 @@ Instead of switching between disconnected systems, administrators, teachers, and
 </td>
 <td  valign="top">
 
-### 🔐 Authentication & Security
+### 🔐 Authentication Security
 
 - Secure authentication
 - Role-based access control
@@ -270,7 +270,7 @@ flowchart TD
     style H fill:#DB2777,color:#fff,stroke:#DB2777
 ```
 
-```text
+<!-- ```text
                   ┌─────────────────────────┐
                   │        EduNexus         │
                   │  School Management App  │
@@ -308,7 +308,7 @@ flowchart TD
                   │        MongoDB          │
                   │        Database         │
                   └─────────────────────────┘
-```
+``` -->
 
 </div>
 
