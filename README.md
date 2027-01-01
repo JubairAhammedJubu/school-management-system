@@ -1,680 +1,498 @@
-# 🎓 EduNexus — School Management System
+ <div align="center">
 
-> A unified EdTech platform designed to simplify and modernize school management by bringing students, teachers, academic activities, and administrative operations into one centralized system.
+# 🎓 EduNexus
+### One School. One Platform. Smarter Management.
 
----
+**A modern School Management System that brings academic activities, administration, and school communication together in one centralized platform.**
 
-## 🌐 Live Links
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2563EB&center=true&vCenter=true&width=650&lines=Manage+Smarter.+Learn+Better.;Connecting+Admins%2C+Teachers+%26+Students.;Simplifying+Everyday+School+Operations.;Built+by+Team+ByteCode+Breakers." alt="Typing SVG" />
 
-| Resource             | Link                                           |
-| -------------------- | ---------------------------------------------- |
-| 🚀 Live Website      | [Visit EduNexus](https://school-management-system-psi-ten.vercel.app/)       |
-| 💻 GitHub Repository | [View Source Code](https://github.com/JubairAhammedJubu/school-management-system) |
+<br/>
+
+[![Live Demo](https://img.shields.io/badge/🚀_LIVE_DEMO-Explore_EduNexus-2563EB?style=for-the-badge)](https://school-management-system-psi-ten.vercel.app/)
+[![Frontend](https://img.shields.io/badge/Frontend-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/JubairAhammedJubu/school-management-system)
+[![Backend](https://img.shields.io/badge/Backend-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/JubairAhammedJubu/EduNexus-Server)
+
+<br/>
+
+<img src="https://raw.githubusercontent.com/JubairAhammedJubu/school-management-system/main/public/Edunexus.png" width="900" alt="EduNexus School Management System"/>
+
+<br/>
+
+<sub><i>One connected platform for managing students, teachers, academic activities, and administrative workflows.</i></sub>
+
+</div>
 
 
----
 
-## 📌 About The Project
+## 🏆 Project Achievement
 
-**EduNexus** is a full-stack **School Management System** developed as an EdTech project.
+<div align="center">
 
-The main goal of this project is to reduce dependency on manual and disconnected school management processes by providing a **unified digital platform** for managing academic and administrative activities.
+<img src="https://img.shields.io/badge/🥈_2ND_PLACE-Programming_Hero_Endgame--13-FFD700?style=for-the-badge&labelColor=171923" />
 
-EduNexus connects three primary user roles:
+### Secured 2nd Place Among 30 Projects
 
-- 👨‍💼 **Admin**
-- 👨‍🏫 **Teacher**
-- 🎓 **Student**
+**Programming Hero — Endgame-13**
+<br>**Project ID:** EG1304.4  
+**Team:** ByteCode Breakers  
+**Achievement:** 2nd Place
 
-Each role has access to specific features and functionalities based on their responsibilities.
+EduNexus, developed by **Team ByteCode Breakers**, achieved **2nd place among 30 participating projects**.
 
----
 
-# 🎯 Problem Statement
+<a href="https://github.com/JubairAhammedJubu/school-management-system/blob/main/public/Endgame-13_Top_Team_Final.png">
+  <img src="https://raw.githubusercontent.com/JubairAhammedJubu/school-management-system/main/public/Endgame-13_Top_Team_Final.png" width="90%" alt="EduNexus - Programming Hero Endgame-13 Top Team Achievement"/>
+</a>
 
-Many schools still rely on manual processes, spreadsheets, paper records, and disconnected systems to manage their daily operations.
+</div>
 
-This can create several problems:
 
-- Difficulty managing student records
-- Manual attendance tracking
-- Complicated examination and result management
-- Difficulty tracking school fees
-- Disconnected notices and announcements
-- Poor visibility into student performance
-- Time-consuming administrative operations
-- Limited access to centralized academic information
+## 🌌 About EduNexus
 
-### 💡 Our Solution
+**EduNexus** is a full-stack EdTech project developed to simplify school management through a centralized digital platform.
 
-**EduNexus** brings essential school operations together into **one unified platform**.
+Traditional school operations often depend on paperwork, spreadsheets, and disconnected systems. EduNexus aims to bring these activities together and make information easier to manage and access.
 
-The system allows administrators, teachers, and students to manage and access the information they need through a role-based system.
+The platform provides dedicated experiences for three primary user roles:
 
----
+- 👨‍💼 **Admin** — manages school operations and administrative activities.
+- 👨‍🏫 **Teacher** — handles academic activities and student-related tasks.
+- 🎓 **Student** — accesses academic information and school updates.
 
-# ✨ Core Features
+### 🎯 Project Goals
 
-## 1. 👨‍🎓 Student Management
+- Centralize school management activities.
+- Reduce manual administrative work.
+- Improve communication between users.
+- Provide secure, role-based access.
+- Make academic information easier to manage and access.
 
-Manage student information from a centralized platform.
 
-- Student profiles
-- Student records
-- Class assignment
-- Academic information
-- Enrollment information
 
----
+## 🎯 The Problem & Our Approach
 
-## 2. 👨‍🏫 Teacher Management
+Schools manage a large amount of academic and administrative information every day. When these operations are handled through separate tools or manual processes, managing information can become difficult.
 
-Manage teacher information and academic responsibilities.
+### Common Challenges
 
-- Teacher profiles
-- Subject assignment
-- Class assignment
-- Teacher records
-- Academic responsibilities
+- 📁 Disconnected student and teacher records.
+- 📋 Time-consuming attendance management.
+- 📝 Complicated examination and result workflows.
+- 💳 Difficulty tracking student fees and payments.
+- 📢 Inefficient communication and notice distribution.
+- 📊 Limited visibility into academic performance.
+- 🔄 Repetitive administrative tasks.
 
----
+### 💡 Our Approach
 
-## 3. 🏫 Class & Subject Management
+EduNexus brings essential school management workflows into one role-based platform.
 
-Administrators can organize the academic structure of the school.
+Instead of switching between disconnected systems, administrators, teachers, and students can access relevant information through a centralized application where make everyday school management more organized, accessible, and efficient.
 
-- Create and manage classes
-- Manage sections
-- Manage subjects
-- Assign teachers to subjects
-- Organize students by class
 
----
+## 📸 Project Preview
 
-## 4. 📋 Attendance Management
+<div align="center">
 
-Teachers can record and manage student attendance.
+<img src="https://raw.githubusercontent.com/JubairAhammedJubu/school-management-system/main/public/Edunexusstd.png" width="900" alt="EduNexus Project Preview"/>
 
-Students can also view their attendance information and history.
+<br/>
 
-Key functionality includes:
+<sub><i>EduNexus — School Management System</i></sub>
 
-- Daily attendance
-- Attendance history
-- Attendance percentage
-- Student attendance tracking
-- Teacher attendance management
+<img src="https://raw.githubusercontent.com/JubairAhammedJubu/school-management-system/main/public/Edunexusstd2.png" width="900" alt="EduNexus Project Preview"/>
 
----
+<br/>
 
-## 5. 📝 Examination & Result Management
+<sub><i>EduNexus — Student Portal</i></sub>
 
-Manage examinations and student academic results.
+<img src="https://raw.githubusercontent.com/JubairAhammedJubu/school-management-system/main/public/Edunexustcr.png" width="900" alt="EduNexus Project Preview"/>
 
-- Create examinations
-- Add examination marks
-- Manage grades
-- Publish results
-- View examination results
-- Track academic performance
+<br/>
 
----
+<sub><i>EduNexus — Teacher portal</i></sub>
 
-## 6. 💳 Fee Management
 
-Manage student fee-related information.
+</div>
 
-- Fee records
-- Payment status
-- Due amounts
-- Payment history
+
+## ✨ Core Features
+
+<table>
+<tr>
+<td valign="top">
+
+### 👨‍💼 Administration
+
+- Admin dashboard and overview
+- Student and teacher management
+- Class, section and subject management
+- Account approval workflow
+- Administrative security controls
+
+</td>
+<td valign="top">
+
+### 📚 Academic Management
+
+- Attendance management
+- Examination and grading
+- Academic results
+- Assignment management
+- Academic notices and events
+
+</td>
+<td  valign="top">
+
+### 💳 Fee Management
+
 - Fee tracking
+- Payment information
+- Student fee records
+- PDF fee receipt generation
+
+</td>
+</tr>
+<tr>
+<td  valign="top">
+
+### 📊 Insights & Communication
+
+- Academic performance overview
+- Dashboard statistics
+- Notices and announcements
+- Academic calendar and events
+
+</td>
+<td  valign="top">
+
+### 🔐 Authentication & Security
+
+- Secure authentication
+- Role-based access control
+- TOTP-based two-factor authentication
+- Password reset
+- Admin account approval
+
+</td>
+<td  valign="top">
+
+### ⚡ User Experience
+
+- Role-specific dashboards
+- Responsive interface
+- Modern navigation
+- Interactive UI elements
+- Organized information display
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 7. 📢 Notice & Announcement Management
+## 👥 User Experiences
 
-Keep students and teachers informed about important school activities.
+### 👨‍💼 Admin Portal
 
-- Create notices
-- Publish announcements
-- View notices
-- School-wide announcements
-- Important academic updates
+The Admin portal provides centralized control over school operations.
 
----
+- Manage student and teacher information.
+- Organize classes, sections, and subjects.
+- Access administrative dashboards and statistics.
+- Review account approval requests.
+- Manage administrative security.
+- Access academic and operational information.
 
-## 8. 📚 Assignment & Homework Management
+### 👨‍🏫 Teacher Portal
 
-Teachers can create and manage assignments and homework.
+The Teacher portal supports everyday academic responsibilities.
 
-Students can:
+- Manage attendance-related activities.
+- Access examination and result workflows.
+- Manage assignments and homework.
+- View relevant student information.
+- Access notices and academic updates.
 
-- View assignments
-- Check deadlines
-- Submit academic tasks
-- Track assignment status
+### 🎓 Student Portal
 
----
+The Student portal provides access to important academic information.
 
-## 9. 📊 Student Performance Analytics
-
-The system can provide insights into student academic performance using information such as:
-
-- Attendance
-- Examination results
-- Assignment completion
-- Performance trends
-
-This helps teachers and administrators better understand student progress.
+- View attendance information.
+- Check examination results.
+- Access assignments and homework.
+- View fee-related information.
+- Read school notices.
+- Access academic updates and events.
 
 ---
 
-## 10. 📅 Academic Calendar & Events
+## 🔐 Authentication & Security
 
-Manage and display important academic activities.
+Security is an important part of EduNexus. The application uses role-based access control and authentication workflows to protect user accounts and restrict access to relevant features.
 
-Examples include:
+**Security highlights:**
 
-- Examination dates
-- School events
-- Academic activities
-- Important deadlines
-- Holidays
+- Better Auth-based authentication.
+- Session-based authentication.
+- Role-based access control (RBAC).
+- TOTP-based two-factor authentication.
+- QR-code setup for authenticator applications.
+- Authenticator-based password reset.
+- Admin account approval workflow.
+- Dedicated Admin Security interface.
 
----
 
-## 11. 🤖 AI-Powered At-Risk Student Prediction
 
-EduNexus includes an AI-assisted feature designed to identify students who may require additional academic attention.
+## 🏗️ System Architecture
 
-The system can consider factors such as:
+EduNexus follows a separated frontend and backend architecture.
 
-- Attendance
-- Examination performance
-- Assignment completion
-- Academic performance trends
+```mermaid
+flowchart TD
+    A["👥 Users"] --> B["Next.js Frontend"]
+    B --> C["Express.js REST API"]
+    C --> D["Better Auth & Middleware"]
+    D --> E["Prisma ORM"]
+    E --> F[("MongoDB Database")]
 
-The purpose is to provide **early supportive insights** to teachers and administrators.
+    C --> G["Email Service"]
+    G --> H["Nodemailer"]
 
-> ⚠️ The AI system is intended to support educational decision-making and does not replace teachers or educational professionals.
-
----
-
-## 12. 📄 Reports & Documents
-
-Generate useful academic and administrative information based on available school data.
-
-Examples include:
-
-- Attendance reports
-- Result reports
-- Student performance reports
-- Fee reports
-- Academic reports
-
----
-
-# 👥 User Roles
-
-EduNexus is designed around three main roles.
-
-### 👨‍💼 Admin
-
-The Admin manages the overall school system.
-
-Main responsibilities:
-
-- Manage students
-- Manage teachers
-- Manage classes
-- Manage subjects
-- Manage fees
-- Publish notices
-- Manage academic information
-- View reports and analytics
-
----
-
-### 👨‍🏫 Teacher
-
-Teachers manage academic activities and student performance.
-
-Main responsibilities:
-
-- Take attendance
-- Manage examinations
-- Enter results
-- Create assignments
-- Manage homework
-- Monitor student performance
-- Access relevant notices and academic information
-
----
-
-### 🎓 Student
-
-Students can access their academic information from one place.
-
-Main functionality:
-
-- View attendance
-- View examination results
-- View assignments
-- Check homework
-- View fee information
-- Read notices
-- Track academic performance
-- View academic events
-
----
-
-# 🛠️ Technology Stack
-
-## Frontend
-
-- **Next.js**
-- **React**
-- **TypeScript**
-- **Tailwind CSS**
-
-## Backend
-
-- **Node.js**
-- **Express.js**
-- **REST API**
-
-## Database
-
-- **PostgreSQL**
-- **Prisma ORM**
-
-## AI
-
-- **AI/ML-based Student Performance Analysis**
-
-## Development Tools
-
-- **Git**
-- **GitHub**
-- **VS Code**
-- **Postman**
-
----
-
-# 🏗️ System Architecture
-
-```text
-                         ┌──────────────────────┐
-                         │       EduNexus       │
-                         │ School Management    │
-                         └──────────┬───────────┘
-                                    │
-                 ┌──────────────────┼──────────────────┐
-                 │                  │                  │
-                 ▼                  ▼                  ▼
-          ┌─────────────┐    ┌─────────────┐    ┌─────────────┐
-          │    Admin    │    │   Teacher   │    │   Student   │
-          └──────┬──────┘    └──────┬──────┘    └──────┬──────┘
-                 │                  │                  │
-                 └──────────────────┼──────────────────┘
-                                    │
-                                    ▼
-                         ┌──────────────────────┐
-                         │       Next.js        │
-                         │    React Frontend    │
-                         └──────────┬───────────┘
-                                    │
-                                    ▼
-                         ┌──────────────────────┐
-                         │      REST API        │
-                         │   Node.js + Express  │
-                         └──────────┬───────────┘
-                                    │
-                                    ▼
-                         ┌──────────────────────┐
-                         │       Prisma         │
-                         │         ORM          │
-                         └──────────┬───────────┘
-                                    │
-                                    ▼
-                         ┌──────────────────────┐
-                         │      PostgreSQL      │
-                         │       Database       │
-                         └──────────┬───────────┘
-                                    │
-                                    ▼
-                         ┌──────────────────────┐
-                         │   AI Performance     │
-                         │      Analysis        │
-                         └──────────────────────┘
+    style A fill:#7C3AED,color:#fff,stroke:#7C3AED
+    style B fill:#2563EB,color:#fff,stroke:#2563EB
+    style C fill:#0891B2,color:#fff,stroke:#0891B2
+    style D fill:#0D9488,color:#fff,stroke:#0D9488
+    style E fill:#D97706,color:#fff,stroke:#D97706
+    style F fill:#16A34A,color:#fff,stroke:#16A34A
+    style G fill:#9333EA,color:#fff,stroke:#9333EA
+    style H fill:#DB2777,color:#fff,stroke:#DB2777
 ```
 
----
-
-# 🔐 Role-Based Access Control
-
-EduNexus follows a role-based access control approach.
-
 ```text
-                    EduNexus
-                        │
-          ┌─────────────┼─────────────┐
-          │             │             │
-          ▼             ▼             ▼
-        Admin        Teacher        Student
-          │             │             │
-          ▼             ▼             ▼
-       Full School    Academic      Academic
-       Management     Management    Access
+                  ┌─────────────────────────┐
+                  │        EduNexus         │
+                  │  School Management App  │
+                  └────────────┬────────────┘
+                               │
+              ┌────────────────┼────────────────┐
+              │                │                │
+              ▼                ▼                ▼
+          ┌────────┐       ┌─────────┐      ┌─────────┐
+          │ Admin  │       │ Teacher │      │ Student │
+          └────┬───┘       └────┬────┘      └────┬────┘
+               │                │                │
+               └────────────────┼────────────────┘
+                                │
+                                ▼
+                  ┌─────────────────────────┐
+                  │      Next.js 16         │
+                  │    React 19 Frontend    │
+                  └────────────┬────────────┘
+                               │
+                               ▼
+                  ┌─────────────────────────┐
+                  │       Express 4         │
+                  │       REST APIs         │
+                  └────────────┬────────────┘
+                               │
+                               ▼
+                  ┌─────────────────────────┐
+                  │        Prisma 6         │
+                  │          ORM            │
+                  └────────────┬────────────┘
+                               │
+                               ▼
+                  ┌─────────────────────────┐
+                  │        MongoDB          │
+                  │        Database         │
+                  └─────────────────────────┘
 ```
 
-Each role can access only the functionality relevant to that role.
+</div>
 
----
 
-# 🎨 Project Highlights
 
-### 🔐 Role-Based Access
+## 🛠️ Technology Stack
 
-Different users receive different permissions according to their roles.
+<div align="center">
 
-### 📱 Responsive Design
+### Frontend
 
-The platform is designed to provide a smooth experience across different screen sizes.
+![Next.js](https://img.shields.io/badge/Next.js_16-000000?style=for-the-badge&logo=next.js&logoColor=white)
+![React](https://img.shields.io/badge/React_19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS_4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white)
+![Lucide](https://img.shields.io/badge/Lucide_React-F56565?style=for-the-badge)
 
-### ⚡ Modern Full-Stack Architecture
+### Backend & Database
 
-The project uses a modern frontend, backend, API, database, and ORM architecture.
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express_4-000000?style=for-the-badge&logo=express&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma_6-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 
-### 🤖 AI Integration
+### Authentication & Communication
 
-AI-assisted academic analysis provides additional insights into student performance.
+![Better Auth](https://img.shields.io/badge/Better_Auth-111827?style=for-the-badge)
+![TOTP](https://img.shields.io/badge/TOTP_2FA-2563EB?style=for-the-badge)
+![Nodemailer](https://img.shields.io/badge/Nodemailer-22A06B?style=for-the-badge)
 
-### 📊 Centralized Management
+### Development & Deployment
 
-School information and academic activities are managed through one centralized platform.
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
-### 🔄 Real-World Workflow
+</div>
 
-The system is designed around real-world school operations rather than isolated CRUD functionality.
 
----
+## 🤝 Development Team
 
-<!-- # 📂 Project Structure
+EduNexus was developed collaboratively by **Team ByteCode Breakers**, consisting of six members.
 
-```text
-EduNexus/
-│
-├── client/
-│   ├── app/
-│   ├── components/
-│   ├── hooks/
-│   ├── lib/
-│   └── ...
-│
-├── server/
-│   ├── controllers/
-│   ├── routes/
-│   ├── middleware/
-│   ├── services/
-│   └── ...
-│
-├── prisma/
-│   ├── schema.prisma
-│   └── migrations/
-│
-├── public/
-│
-├── README.md
-│
-└── package.json
-```
+<div align="center">
 
-> The exact project structure may change during development. -->
+| # | Team Member | Role | GitHub |
+|:--:|:--|:--|:--|
+| 01 | **Jubair Ahammed Jubu** | Team Leader | [@JubairAhammedJubu](https://github.com/JubairAhammedJubu) |
+| 02 | **Amit Chandra Das** | Team Member | [@amitchandradas2004](https://github.com/amitchandradas2004) |
+| 03 | **Tanzim Ahmed** | Team Member | [@Tah56](https://github.com/Tah56) |
+| 04 | **Tarif Hasan Samin** | Team Member | [@Samincode01](https://github.com/Samincode01) |
+| 05 | **Md Rahim Miah** | Team Member | [@Rahim-Ahmed-10](https://github.com/Rahim-Ahmed-10) |
+| 06 | **Tasfia Islam Raisha** | Team Member | [@tash-9](https://github.com/tash-9) |
 
----
+</div>
 
-# 🚀 Getting Started
+### 🔄 Collaboration Workflow
 
-## Prerequisites
+- Git and GitHub for version control.
+- Feature-based branch development.
+- Pull requests and code reviews.
+- Frontend and backend integration.
+- Collaborative debugging and testing.
+- Shared project documentation.
 
-Before running the project locally, make sure you have installed:
 
-- Node.js
+
+## 🚀 Getting Started
+
+To explore the project locally, you need to clone both repositories because the frontend and backend are maintained separately.
+
+### Prerequisites
+
+Make sure you have installed:
+
+- [Node.js](https://nodejs.org/)
 - npm
-- PostgreSQL
-- Git
+- [Git](https://git-scm.com/)
+- MongoDB access
 
----
-
-## 1. Clone the Repository
+### 1. Clone the Frontend Repository
 
 ```bash
 git clone https://github.com/JubairAhammedJubu/school-management-system.git
+
+cd school-management-system
 ```
 
----
-
-## 2. Navigate to the Project
-
-```bash
-cd EduNexus
-```
-
----
-
-## 3. Install Dependencies
+### 2. Install Frontend Dependencies
 
 ```bash
 npm install
 ```
 
----
+### 3. Clone the Backend Repository
 
-## 4. Configure Environment Variables
-
-Create a `.env` file in the appropriate project directory.
-
-Example:
-
-```env
-DATABASE_URL="your_postgresql_database_url"
-
-NEXT_PUBLIC_SERVER_URL="your_api_url"
-
-# Add other required environment variables here
-```
-
-> Never commit your `.env` file or secret credentials to GitHub.
-
----
-
-## 5. Generate Prisma Client
+Open another terminal:
 
 ```bash
-npx prisma generate
+git clone https://github.com/JubairAhammedJubu/EduNexus-Server.git
+
+cd EduNexus-Server
 ```
 
----
-
-## 6. Run Database Migrations
+### 4. Install Backend Dependencies
 
 ```bash
-npx prisma migrate dev
+npm install
 ```
 
----
+### 5. Configure Environment Variables
 
-## 7. Start the Development Server
+Create the required environment files using the `.env.example` files available in the respective repositories.
 
-```bash
-npm run dev
-```
+Configure the required values for:
 
-The application will normally be available at:
+- MongoDB connection.
+- Authentication configuration.
+- Frontend and backend API communication.
+- Email service and password reset.
+
+> ⚠️ Environment variable names and required values should follow each repository's `.env.example`. Never commit secret credentials or private keys.
+
+### 6. Start the Development Servers
+
+Use the development scripts defined in each repository's `package.json`.
+
+For the frontend, the application is generally available at:
 
 ```text
 http://localhost:3000
 ```
 
----
+Start the backend separately using its configured development script.
 
-# 🧪 Testing
 
-The project will include testing for important application functionality.
 
-Testing areas may include:
+## 🔮 Future Scope
 
-- Authentication
-- Authorization
-- Role-based access
-- API endpoints
-- Database operations
-- Student management
-- Attendance management
-- Result management
-- Fee management
-- Assignment management
-- AI-related functionality
+Potential areas for further development include:
 
----
+- 📱 Dedicated mobile application.
+- 📧 Expanded email and notification services.
+- 💬 Parent-teacher communication.
+- 📊 More advanced academic analytics.
+- 🤖 AI-assisted student performance insights.
+- 🗓️ Smarter academic timetable management.
+- 📄 Extended academic and administrative reporting.
 
-# 🔮 Future Improvements
 
-The project may be extended with additional features in the future.
 
-Potential improvements include:
+## 📚 Project Documentation
 
-- 📱 Mobile application
-- 💬 Parent-teacher communication
-- 🗓️ Intelligent timetable scheduling
-- 💳 Online fee payment
-- 📈 Advanced analytics
-- 🤖 Personalized homework recommendations
-- 🔔 Automated notifications
-- 📧 Email/SMS notifications
-- 🧠 More advanced AI-powered insights
-- 📄 Advanced report generation
+| Resource | Link |
+|:--|:--|
+| 📄 Project Proposal | [View Proposal](https://docs.google.com/document/d/13FT6DJzoseEc-Pd6wnyzvUCe5kQggapIKbgSh0DHdYc/edit?tab=t.0) |
+| 📋 Software Requirements Specification | [View SRS](https://docs.google.com/document/d/1y9T6nhDedXsRsU9_vOxTAKLPG4g3fpsdb3dIsyrz5Ns/edit?tab=t.0) |
+| 💻 Frontend Repository | [View Frontend](https://github.com/JubairAhammedJubu/school-management-system) |
+| ⚙️ Backend Repository | [View Backend](https://github.com/JubairAhammedJubu/EduNexus-Server) |
+| 🌐 Live Application | [Visit EduNexus](https://school-management-system-psi-ten.vercel.app/) |
 
----
 
-# 👨‍💻 Development Team
 
-This project is being developed by a team of **6 members**.
+## ❤️ Acknowledgement
 
-| #   | Name                    | Role           | GitHub Profile                                   |
-| --- | ----------------------- | -------------- | ------------------------------------------------ |
-| 1   | **Jubair Ahammed Jubu** | 🏆 Team Leader | [Profile](https://github.com/JubairAhammedJubu)  |
-| 2   | **Tanzim Ahmed**        | 💻 Team Member | [Profile](https://github.com/Tah56)              |
-| 3   | **Tarif Hasan Samin**   | 💻 Team Member | [Profile](https://github.com/Samincode01)        |
-| 4   | **Md Rahim Miah**       | 💻 Team Member | [Profile](https://github.com/Rahim-Ahmed-10)                     |
-| 5   | **Tasfia Islam Raisha** | 💻 Team Member | [Profile](https://github.com/tash-9)                    |
-| 6   | **Amit Chandra Das**    | 💻 Team Member | [Profile](https://github.com/amitchandradas2004) |
+EduNexus represents a collaborative learning journey where we applied full-stack development, backend engineering, authentication, database management, and teamwork to build a real-world EdTech solution.
 
----
+A special thanks to **Programming Hero** for providing the learning environment and opportunity to build and showcase this project.
 
-# 🤝 Team Collaboration
 
-The project is being developed collaboratively by all six team members.
-
-Our development workflow focuses on:
-
-- Git & GitHub
-- Feature-based development
-- Branch management
-- Pull requests
-- Code reviews
-- API integration
-- Database design
-- Responsive UI development
-- Testing
-- Documentation
-- Team communication
-
----
-
-# 📸 Project Preview
-
-Screenshots and demonstrations will be added as the project progresses.
-
-## 🏠 Homepage
-
-Coming soon...
-
-## 👨‍💼 Admin Portal
-
-Coming soon...
-
-## 👨‍🏫 Teacher Portal
-
-Coming soon...
-
-## 🎓 Student Portal
-
-Coming soon...
-
----
-
-# 📌 Project Status
-
-🚧 **Currently in Development**
-
-EduNexus is actively being developed by our team.
-
-We are continuously working on new features, improvements, integrations, and optimizations.
-
-### 🚀 More updates coming soon!
-
----
-
-# 📄 Project Documentation
-
-| Document                               | Link                                                                                                                                 |
-| -------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
-| 📄 Project Proposal                    | [View Proposal](https://docs.google.com/document/d/13FT6DJzoseEc-Pd6wnyzvUCe5kQggapIKbgSh0DHdYc/edit?tab=t.0#heading=h.88wxofd6cz0b) |
-| 📋 Software Requirements Specification | [View SRS](https://docs.google.com/document/d/1y9T6nhDedXsRsU9_vOxTAKLPG4g3fpsdb3dIsyrz5Ns/edit?tab=t.0)                                                                                                            |
-| 💻 Source Code                         | [GitHub Repository](https://github.com/JubairAhammedJubu/school-management-system)                                                   |
-| 🌐 Live Project                        | [Visit Website](https://school-management-system-psi-ten.vercel.app)                                                                 |
-
----
-
-# ⭐ Project Goals
-
-The main goals of EduNexus are to:
-
-- Reduce manual school operations
-- Centralize academic information
-- Improve communication between school users
-- Simplify attendance and result management
-- Improve fee tracking
-- Provide better academic visibility
-- Support teachers with useful student insights
-- Introduce AI-assisted academic analysis
-- Create a scalable real-world EdTech platform
-
----
-
-# 📜 License
-
-This project is developed for **educational and project purposes**.
-
----
-
-# ❤️ Acknowledgement
-
-This project is being developed as a collaborative learning experience where we are applying full-stack development concepts to solve a real-world problem in the **EdTech** sector.
-
----
 
 <div align="center">
 
 ## 🎓 EduNexus
 
-### One School. One Platform. Smarter Management.
+### Making School Management Smarter.
 
-**Built with ❤️ by our team of six developers.**
+**🌟 Built with dedication by ByteCode Breakers**
 
-🚧 **Currently under development — more updates coming soon! 🚀**
+<img src="https://img.shields.io/badge/Made_with-❤️-FFFFFF?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Powered_by-Teamwork-8B5CF6?style=for-the-badge" />
+
+<sub>© 2026 EduNexus · Programming Hero Endgame-13</sub>
 
 </div>
